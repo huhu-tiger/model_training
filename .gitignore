@@ -1,0 +1,72 @@
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Env files
+.env
+.env.*
+.venv/
+venv/
+
+# Conda / local settings
+.conda/
+
+# Logs
+*.log
+logs/
+
+# Training artifacts
+outputs/
+output/
+runs/
+wandb/
+mlruns/
+checkpoints/
+checkpoint-*/
+*.ckpt
+
+# Model artifacts
+*.bin
+*.pt
+*.pth
+*.safetensors
+
+# HF / cache
+.cache/
+**/.cache/
+.huggingface/
+
+# Data files (large)
+*.parquet
+*.tsv
+*.csv
+
+# Keep docs and configs tracked
+!deploy.md
+!**/*.yaml
+!**/*.yml
+!**/*.json
+!**/*.jsonl
+
+# LlamaFactory local env
+LlamaFactory/.env.local
+guard/datasets/source
+guard/datasets/sft
+models/
+saves/
+llamaboard_cache/
